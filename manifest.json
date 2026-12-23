@@ -1,7 +1,7 @@
 {
-  "name": "Agenda Musical RGV",
-  "short_name": "Agenda Musical RGV",
-  "description": "Agenda Musical CCB: ensaios locais, ensaios regionais e reuniões.",
+  "name": "Agenda Musical REG-IPA",
+  "short_name": "Agenda Musical REG-IPA",
+  "description": "Agenda Musical CCB: Ensaios Locais, Ensaios Regionais e Reuniões.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
